@@ -1,9 +1,11 @@
 package org.firstinspires.ftc.teamcode.mechanisms.Flywheel;
 
+import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
+@Configurable
 @TeleOp
 public class kSTuner extends OpMode {
 

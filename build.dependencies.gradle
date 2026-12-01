@@ -2,7 +2,7 @@ repositories {
     mavenCentral()
     maven { url 'https://repo.dairy.foundation/releases/'}
     google() // Needed for androidx
-    maven { url 'https://bymaven.bylazar.com/releases'}
+    maven { url 'https://mymaven.bylazar.com/releases'}
 }
 
 dependencies {
@@ -20,5 +20,5 @@ dependencies {
     implementation 'com.pedropathing:tuning:1.0.3'
 
     // Panels dashboard
-    implementation 'com.bylazar:fullpanels:1.0.18'
+    implementation 'com.bylazar:fullpanels:1.0.20'
 }
